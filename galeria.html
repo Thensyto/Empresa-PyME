@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería - TecnoSoluciones</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <img src="img/logo.png" alt="Logo TecnoSoluciones" class="logo-img">
+                        <span class="logo-text">TecnoSoluciones</span>
+                    </div>
+                    <button class="menu-toggle" id="menuToggle">☰</button>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="productos.html">Productos</a></li>
+                        <li><a href="galeria.html" class="active">Galería</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Nuestra Galería</h1>
+            <p>Proyectos y productos que hemos desarrollado</p>
+        </div>
+    </section>
+
+    <section class="gallery-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="proyectos">Proyectos</button>
+                <button class="filter-btn" data-filter="productos">Productos</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="gallery-item" data-filter="proyectos">
+                    <div class="gallery-image">
+                        <img src="img/producto1.png" alt="Proyecto 1">
+                        <div class="gallery-overlay">
+                            <h3>Transformación Digital</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-filter="productos">
+                    <div class="gallery-image">
+                        <img src="img/producto2.png" alt="Producto 1">
+                        <div class="gallery-overlay">
+                            <h3>E-commerce B2B</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-filter="proyectos">
+                    <div class="gallery-image">
+                        <img src="img/producto3.png" alt="Proyecto 2">
+                        <div class="gallery-overlay">
+                            <h3>Análisis de Datos</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-filter="productos">
+                    <div class="gallery-image">
+                        <img src="img/producto4.png" alt="Producto 2">
+                        <div class="gallery-overlay">
+                            <h3>Chatbot IA</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-stats">
+        <div class="container">
+            <h2>Nuestros Logros</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>500+</h3>
+                    <p>Proyectos Completados</p>
+                </div>
+                <div class="stat-item">
+                    <h3>300+</h3>
+                    <p>Clientes Satisfechos</p>
+                </div>
+                <div class="stat-item">
+                    <h3>50+</h3>
+                    <p>Productos Desarrollados</p>
+                </div>
+                <div class="stat-item">
+                    <h3>10+</h3>
+                    <p>Años de Experiencia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>TecnoSoluciones</h4>
+                    <p>Soluciones tecnológicas para el crecimiento de tu empresa.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="productos.html">Productos</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>Email: info@tecnosoluciones.com</p>
+                    <p>Teléfono: +34 600 123 456</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">Facebook</a>
+                        <a href="#" class="social-icon">Twitter</a>
+                        <a href="#" class="social-icon">LinkedIn</a>
+                        <a href="#" class="social-icon">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TecnoSoluciones. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
